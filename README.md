@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Text-Reveal/  
 **Repository:** https://github.com/Chandrasen74/Text-Reveal
 
+![Demo GIF of Text-Reveal](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Text-Reveal](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Text-Reveal` is a HTML/CSS project.
